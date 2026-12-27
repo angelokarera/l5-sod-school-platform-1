@@ -170,6 +170,10 @@ Screenshots are in the `screenshots/` folder.
 ![Mobile homepage](screenshots/extra/03-mobile-home.png)
 ![Mobile menu](screenshots/extra/04-mobile-menu.png)
 
+## Use of AI
+
+I used AI (ChatGPT) to help me write some of the code in this project. Since I am still learning React and Next.js, there were times I got stuck and used it to help me understand how something works or to fix a bug. For example it helped me figure out how to use `useEffect` correctly, how to structure the quiz marking logic, and how to pass props between components. I did not just copy and paste everything — I read through what it gave me, changed things to fit my project, and made sure I understood it before using it. It was like having someone explain things when I was confused.
+
 ## Security note
 
 Passwords are saved as plain text in `localStorage`. This is only for a school demo — do not use real passwords. A real app would need a backend, password hashing, HTTPS, and a proper database.
