@@ -179,7 +179,7 @@ Screenshots are in the `screenshots/` folder.
 
 ## Use of AI
 
-I used AI (ChatGPT) to help me write some of the code in this project. Since I am still learning React and Next.js, there were times I got stuck and used it to help me understand how something works or to fix a bug. For example it helped me figure out how to use `useEffect` correctly, how to structure the quiz marking logic, and how to pass props between components. I did not just copy and paste everything — I read through what it gave me, changed things to fit my project, and made sure I understood it before using it. It was like having someone explain things when I was confused. I wrote a full table of this in Section 9 (AI Use Log) of `docs/TECHNICAL-REPORT.md`.
+I used AI (ChatGPT) to help me write some of the code in this project. Since I am still learning React and Next.js, there were times I got stuck and used it to help me understand how something works or to fix a bug. For example it helped me figure out how to use `useEffect` correctly, how to structure the quiz marking logic, and how to pass props between components. I did not just copy and paste everything — I read through what it gave me, changed things to fit my project, and made sure I understood it before using it. It was like having someone explain things when I was confused. I wrote a full table of this in Section 10 (AI Use Log) of `docs/TECHNICAL-REPORT.md`.
 
 ## Security note
 

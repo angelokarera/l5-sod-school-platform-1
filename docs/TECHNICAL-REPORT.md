@@ -1,5 +1,7 @@
 # Technical Report — Smart School Learning and National Examination Revision Platform
 
+## 1. Title page
+
 **Project title:** Smart School Learning and National Examination Revision Platform
 
 **Student name:** NKUSI KARERA ANGE
@@ -12,7 +14,7 @@
 
 ---
 
-## 1. Introduction
+## 2. Introduction
 
 When I revise for my national examinations, my notes, past questions and quiz marks are in different places. Sometimes I forget which topic I already read and which questions I got wrong. I built this platform so that a student can open one website and do everything in one place: read short notes, search examination-style questions, take a quiz that marks itself, and see the results on a dashboard.
 
@@ -20,7 +22,7 @@ My aim was to make a simple, working website that follows everything required in
 
 ---
 
-## 2. Research and concepts
+## 3. Research and concepts
 
 Before writing the code, I revised the React and Next.js ideas from the assignment and from the official documentation. I wrote the answers below in my own words.
 
@@ -97,7 +99,7 @@ useEffect(() => {
 
 ---
 
-## 3. Tools and technologies
+## 4. Tools and technologies
 
 I kept the project simple and did not install extra libraries.
 
@@ -116,7 +118,7 @@ I kept the project simple and did not install extra libraries.
 
 ---
 
-## 4. Implementation
+## 5. Implementation
 
 I built the project step by step and tested after each step.
 
@@ -227,7 +229,7 @@ I used Tailwind grid classes like `grid-cols-1 md:grid-cols-2 lg:grid-cols-3` an
 
 ---
 
-## 5. Results and testing
+## 6. Results and testing
 
 ### 5.1 The eleven required features
 
@@ -268,7 +270,7 @@ All screenshots in `screenshots/` are real pictures of my running app. `screensh
 
 ---
 
-## 6. Challenges and solutions
+## 7. Challenges and solutions
 
 1. **ESLint rule `react-hooks/set-state-in-effect` and hydration:** At first I called `setState` directly inside `useEffect` to read `localStorage`, and ESLint complained. I moved the read into `setTimeout(..., 0)` with a cleanup `clearTimeout`. This waits for the first render so the server HTML and browser HTML match, and the lint error disappeared.
 2. **Navbar did not update after login or logout:** The Navbar kept showing old information until I refreshed the page. I added `notifyAuthChange()` in `lib/auth.js`, which dispatches a `smartSchoolAuthChanged` event. Both `Navbar.jsx` and `app/dashboard/page.js` listen for that event and reload the current user.
@@ -278,7 +280,7 @@ All screenshots in `screenshots/` are real pictures of my running app. `screensh
 
 ---
 
-## 7. Limitations and improvements
+## 8. Limitations and improvements
 
 My platform works well for a school demo, but it has some limits that I can explain honestly:
 
@@ -291,13 +293,13 @@ Later I would like to add a real database, safe login with hashed passwords, ran
 
 ---
 
-## 8. Conclusion
+## 9. Conclusion
 
 Building this platform helped me understand how React and Next.js work together. I can now explain props, state, hooks, controlled forms, reusable components, Server and Client Components, App Router folders, dynamic routes, automatic marking and `localStorage`. Testing in a real browser at real screen widths taught me that reading code is not enough — I found real console errors and layout issues and fixed them. This project also keeps my national examination revision active because the questions and notes are the kind of material I need to study. I am ready to demonstrate every page and make a small change on request.
 
 ---
 
-## 9. AI Use Log
+## 10. AI Use Log
 
 I used AI learning tools (ChatGPT) as allowed by Rule 6 to help me understand ideas and fix bugs, and I checked every suggestion in the real project before using it.
 
@@ -313,7 +315,7 @@ I used AI learning tools (ChatGPT) as allowed by Rule 6 to help me understand id
 
 ---
 
-## 10. Honesty declaration
+## 11. Honesty declaration
 
 | Declaration | I agree |
 |---|---|
