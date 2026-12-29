@@ -220,5 +220,5 @@ I know that a push made on another day does not replace a missed push day, so I 
 
 - **Name:** Nkusi karera Ange
 - **Class:** L5SOD A
-- **GitHub:** `nkusikarera`
+- **GitHub:** `angelokarera`
 - **Repo:** https://github.com/nkusikarera/l5-sod-school-platform.git

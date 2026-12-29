@@ -4,7 +4,7 @@
 |---|---|
 | Week | Week 1 (Days 1 to 7) |
 | Student name and class | Nkusi karera Ange · L5SOD A |
-| GitHub username | `nkusikarera` |
+| GitHub username | `angelokarera` |
 | Repository link | https://github.com/nkusikarera/l5-sod-school-platform.git |
 | Dates covered (Monday to Sunday) | Monday 21 December 2026 to Sunday 27 December 2026 |
 
