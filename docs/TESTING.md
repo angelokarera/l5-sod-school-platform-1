@@ -1,7 +1,7 @@
 # Testing Checklist and Results
 
-**Student:** NKUSI KARERA ANGE  
-**Class:** L5 SODA  
+**Student:** Nkusi karera Ange  
+**Class:** L5SOD A  
 **Date:** 26 December 2026
 
 ## Introduction

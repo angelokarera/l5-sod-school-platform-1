@@ -1,6 +1,6 @@
 # Smart School Learning and National Examination Revision Platform
 
-This is my Level 5 Software Development (L5SODA) vacation assignment. I built it to help students revise for national exams in one place.
+This is my Level 5 Software Development (L5SOD A) vacation assignment. I built it to help students revise for national exams in one place.
 
 ## What the project does
 
@@ -218,8 +218,7 @@ I know that a push made on another day does not replace a missed push day, so I 
 
 ## Author
 
-- **Name:** NKUSI KARERA ANGE
-- **Class:** L5SODA
-- **Index number:** *[write my index number here before submitting]*
+- **Name:** Nkusi karera Ange
+- **Class:** L5SOD A
 - **GitHub:** `angelokarera`
 - **Repo:** https://github.com/angelokarera/l5-sod-school-platform-1.git

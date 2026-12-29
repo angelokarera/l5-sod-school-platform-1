@@ -3,7 +3,7 @@
 | Field | My answer |
 |---|---|
 | Week | Week 2 (Days 8 to 14) |
-| Student name, class and index number | NKUSI KARERA ANGE · L5SODA · *[write my index number here]* |
+| Student name and class | Nkusi karera Ange · L5SOD A |
 | GitHub username | `angelokarera` |
 | Repository link | https://github.com/angelokarera/l5-sod-school-platform-1.git |
 | Dates covered (Monday to Sunday) | Monday 28 December 2026 to Sunday 3 January 2027 |
@@ -34,7 +34,7 @@ I wrapped `PracticeClient` and `QuizClient` in `<Suspense>` in their `page.js` f
 
 ## 5. What I will work on next
 
-I will complete the remaining scheduled GitHub pushes (Wednesday 30 December, Friday 1 January and Sunday 3 January), confirm that my teacher `tedeveloper1` has been invited as a collaborator on GitHub, fill in my index number in the title page and reports, and practise a 10-minute live demonstration of each project before presenting.
+I will complete the remaining scheduled GitHub pushes (Wednesday 30 December, Friday 1 January and Sunday 3 January), confirm that my teacher `tedeveloper1` has been invited as a collaborator on GitHub, and practise a 10-minute live demonstration of each project before presenting.
 
 ## 6. Link to my GitHub repository
 

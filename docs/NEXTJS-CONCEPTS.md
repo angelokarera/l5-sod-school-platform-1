@@ -1,6 +1,6 @@
 # How I Used Next.js in This Project
 
-*Written by Nkusi Karera Ange (L5 SODA) in simple English so I can explain my own work.*
+*Written by Nkusi karera Ange (L5SOD A) in simple English so I can explain my own work.*
 
 ---
 

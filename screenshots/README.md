@@ -1,8 +1,8 @@
 # Screenshots and "How I Did It" Notes
 
-*By NKUSI KARERA ANGE, L5 SODA.*
+*By Nkusi karera Ange, L5SOD A.*
 
-All images in this folder are **real screenshots captured with headless Google Chrome from the running app at `http://localhost:3000`** on 26 December 2026. The demo data you see (name "Nkusi Karera Ange", email `ange@school.rw`, a 75% quiz result and a saved topic) was created by actually registering, logging in, marking a topic and submitting a quiz during the capture — nothing was drawn or edited into the pictures.
+All images in this folder are **real screenshots captured with headless Google Chrome from the running app at `http://localhost:3000`** on 26 December 2026. The demo data you see (name "Nkusi karera Ange", email `ange@school.rw`, a 75% quiz result and a saved topic) was created by actually registering, logging in, marking a topic and submitting a quiz during the capture — nothing was drawn or edited into the pictures.
 
 - `app/` — the **12 main application views**
 - `extra/` — extra evidence (empty dashboard, quiz setup, mobile phone views, friendly 404, JSON API)

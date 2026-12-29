@@ -4,9 +4,8 @@
 
 **Project title:** Smart School Learning and National Examination Revision Platform
 
-**Student name:** NKUSI KARERA ANGE
-**Class:** L5SODA
-**Index number:** *[write my index number here before submitting]*
+**Student name:** Nkusi karera Ange
+**Class:** L5SOD A
 **Module:** React Development with Next.js
 **School:** World Mission High School
 **Date:** 29 December 2026
@@ -324,4 +323,4 @@ I used AI learning tools (ChatGPT) as allowed by Rule 6 to help me understand id
 | I did not copy from a classmate, a website or a tutorial without understanding it and writing my own implementation. | I agree |
 | I used no real cryptocurrency, made no financial transaction and used fictional student information only. | I agree |
 
-**Student name:** NKUSI KARERA ANGE  **Signature:** ________________  **Date:** ____________
+**Student name:** Nkusi karera Ange  **Signature:** ________________  **Date:** ____________

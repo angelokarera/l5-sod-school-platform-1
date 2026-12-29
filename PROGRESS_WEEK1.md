@@ -3,7 +3,7 @@
 | Field | My answer |
 |---|---|
 | Week | Week 1 (Days 1 to 7) |
-| Student name, class and index number | NKUSI KARERA ANGE · L5SODA · *[write my index number here]* |
+| Student name and class | Nkusi karera Ange · L5SOD A |
 | GitHub username | `angelokarera` |
 | Repository link | https://github.com/angelokarera/l5-sod-school-platform-1.git |
 | Dates covered (Monday to Sunday) | Monday 21 December 2026 to Sunday 27 December 2026 |
