@@ -62,5 +62,6 @@ Every screenshot has an explanation in `screenshots/README.md`.
 | Wednesday | Wednesday 30 December 2026 | Not yet at the time I am writing this (29 December) — I will push the corrected documentation then | — |
 | Friday | Friday 1 January 2027 | Not yet | — |
 | Sunday | Sunday 3 January 2027 | Not yet — I will push this report with the final Sunday push | — |
+| Extra (not a scheduled day) | Tuesday 29 December 2026 | Completed Appendix B report, corrected screenshot notes, README and weekly reports | `2562521` docs: complete student technical report, progress reports and fix screenshot notes (plus this honest push-record update) |
 
-I am writing this report on 29 December 2026, so I cannot honestly claim the three Week 2 pushes have happened yet. My verified commits so far are 23 December (`e1fb4aa`, `4b85acb`) and 27 December (`46e399c`, `9b4a100`, `90874f1`), plus the documentation fix commit I will make today. I still need to confirm the teacher collaborator (`tedeveloper1`) on GitHub.
+I am writing this report on 29 December 2026, so I cannot honestly claim the three Week 2 scheduled pushes have happened yet. My verified commits so far are 23 December (`e1fb4aa`, `4b85acb`), 27 December (`46e399c`, `9b4a100`, `90874f1`) and 29 December (`2562521`). I still need to confirm the teacher collaborator (`tedeveloper1`) on GitHub.
