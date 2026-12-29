@@ -4,8 +4,8 @@
 |---|---|
 | Week | Week 1 (Days 1 to 7) |
 | Student name and class | Nkusi karera Ange · L5SOD A |
-| GitHub username | `angelokarera` |
-| Repository link | https://github.com/angelokarera/l5-sod-school-platform-1.git |
+| GitHub username | `nkusikarera` |
+| Repository link | https://github.com/nkusikarera/l5-sod-school-platform.git |
 | Dates covered (Monday to Sunday) | Monday 21 December 2026 to Sunday 27 December 2026 |
 
 ## 1. What I completed this week
@@ -36,7 +36,7 @@ In Week 2 I will build the search and filter bar, the practice page, the interac
 
 ## 6. Link to my GitHub repository
 
-https://github.com/angelokarera/l5-sod-school-platform-1.git
+https://github.com/nkusikarera/l5-sod-school-platform.git
 
 ## 7. Screenshots or other evidence
 

@@ -114,7 +114,7 @@ l5-sod-school-platform/
 You need Node.js version 20 or newer.
 
 ```bash
-git clone https://github.com/angelokarera/l5-sod-school-platform-1.git
+git clone https://github.com/nkusikarera/l5-sod-school-platform.git
 cd l5-sod-school-platform
 npm install
 npm run dev
@@ -220,5 +220,5 @@ I know that a push made on another day does not replace a missed push day, so I 
 
 - **Name:** Nkusi karera Ange
 - **Class:** L5SOD A
-- **GitHub:** `angelokarera`
-- **Repo:** https://github.com/angelokarera/l5-sod-school-platform-1.git
+- **GitHub:** `nkusikarera`
+- **Repo:** https://github.com/nkusikarera/l5-sod-school-platform.git
