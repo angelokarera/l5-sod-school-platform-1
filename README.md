@@ -114,7 +114,7 @@ l5-sod-school-platform/
 You need Node.js version 20 or newer.
 
 ```bash
-git clone https://github.com/nkusikarera/l5-sod-school-platform.git
+git clone https://github.com/angelokarera/l5-sod-school-platform-1.git
 cd l5-sod-school-platform
 npm install
 npm run dev
@@ -170,23 +170,54 @@ Screenshots are in the `screenshots/` folder.
 ![Mobile homepage](screenshots/extra/03-mobile-home.png)
 ![Mobile menu](screenshots/extra/04-mobile-menu.png)
 
+## Technical report and testing
+
+- My full technical report (following Appendix B) is in [`docs/TECHNICAL-REPORT.md`](docs/TECHNICAL-REPORT.md).
+- My 21 testing activities and results are in [`docs/TESTING.md`](docs/TESTING.md).
+- My simple explanations of Next.js are in [`docs/NEXTJS-CONCEPTS.md`](docs/NEXTJS-CONCEPTS.md).
+- Every screenshot is explained in [`screenshots/README.md`](screenshots/README.md).
+
 ## Use of AI
 
-I used AI (ChatGPT) to help me write some of the code in this project. Since I am still learning React and Next.js, there were times I got stuck and used it to help me understand how something works or to fix a bug. For example it helped me figure out how to use `useEffect` correctly, how to structure the quiz marking logic, and how to pass props between components. I did not just copy and paste everything — I read through what it gave me, changed things to fit my project, and made sure I understood it before using it. It was like having someone explain things when I was confused.
+I used AI (ChatGPT) to help me write some of the code in this project. Since I am still learning React and Next.js, there were times I got stuck and used it to help me understand how something works or to fix a bug. For example it helped me figure out how to use `useEffect` correctly, how to structure the quiz marking logic, and how to pass props between components. I did not just copy and paste everything — I read through what it gave me, changed things to fit my project, and made sure I understood it before using it. It was like having someone explain things when I was confused. I wrote a full table of this in Section 9 (AI Use Log) of `docs/TECHNICAL-REPORT.md`.
 
 ## Security note
 
 Passwords are saved as plain text in `localStorage`. This is only for a school demo — do not use real passwords. A real app would need a backend, password hashing, HTTPS, and a proper database.
 
+## GitHub push dates (honest record)
+
+The assignment asks for six pushes on Wednesdays, Fridays and Sundays. Here is what my Git history really shows so far:
+
+| Required push day | Status | Actual commit(s) |
+|---|---|---|
+| Wednesday 23 December 2026 | Done (2 commits) | `e1fb4aa` Initial commit; `4b85acb` Update README with project details |
+| Friday 25 December 2026 | Missed | — |
+| Sunday 27 December 2026 | Done (3 commits, late bulk upload) | `46e399c` feat: initialize project with Next.js, React, and TypeScript setup; `9b4a100` update README for clarity; `90874f1` updated readme |
+| Wednesday 30 December 2026 | Not yet | — |
+| Friday 1 January 2027 | Not yet | — |
+| Sunday 3 January 2027 | Not yet | — |
+
+I know that a push made on another day does not replace a missed push day, so I will make the remaining scheduled pushes honestly as I finish. I also still need to confirm on GitHub that my teacher (`tedeveloper1`) has been invited as a collaborator.
+
+## Honesty declaration
+
+- I declare that this project is my own work, as allowed by Rule 6, and I documented this use honestly.
+- The GitHub history reflects my real work over the two weeks.
+- I did not copy from a classmate, a website or a tutorial without understanding it and writing my own implementation.
+- I used no real cryptocurrency, made no financial transaction and used fictional student information only.
+
 ## Project status
 
 - The app is built and working locally.
-- `npm run lint` and `npm run build` both pass with no errors.
-- I still need to finish checking `docs/TECHNICAL-REPORT.md` and `screenshots/README.md`, then push everything to GitHub and confirm the teacher collaborator (`tedeveloper1`) has access.
+- `npm run lint` and `npm run build` both pass with no errors, and all routes were checked on the local server.
+- `docs/TECHNICAL-REPORT.md`, `docs/TESTING.md`, `docs/NEXTJS-CONCEPTS.md` and `screenshots/README.md` now match the real code.
+- Still to do before final submission: complete the remaining scheduled GitHub pushes and confirm the teacher collaborator (`tedeveloper1`) on GitHub.
 
 ## Author
 
 - **Name:** NKUSI KARERA ANGE
 - **Class:** L5SODA
+- **Index number:** *[write my index number here before submitting]*
 - **GitHub:** `angelokarera`
-- **Repo:** https://github.com/nkusikarera/l5-sod-school-platform.git
+- **Repo:** https://github.com/angelokarera/l5-sod-school-platform-1.git

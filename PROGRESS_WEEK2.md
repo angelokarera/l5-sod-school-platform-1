@@ -1,49 +1,66 @@
-# Progress Report - Week 2
+# Progress Report — Week 2
 
-Name: NKUSI KARERA ANGE  
-Class: L5SODA  
-GitHub username: angelokarera  
-Project: Smart School Learning and National Examination Revision Platform  
-Git remote in project: https://github.com/nkusikarera/l5-sod-school-platform.git  
+| Field | My answer |
+|---|---|
+| Week | Week 2 (Days 8 to 14) |
+| Student name, class and index number | NKUSI KARERA ANGE · L5SODA · *[write my index number here]* |
+| GitHub username | `angelokarera` |
+| Repository link | https://github.com/angelokarera/l5-sod-school-platform-1.git |
+| Dates covered (Monday to Sunday) | Monday 28 December 2026 to Sunday 3 January 2027 |
 
-## What I worked on this week
+## 1. What I completed this week
 
-This week I finished the remaining main features of the platform, tested how it looks on smaller screens, ran my checks and updated my documentation.
+I finished the remaining features of the platform. I built `components/SearchFilter.jsx` with a search box, a subject dropdown, an optional difficulty dropdown, a result counter and a **Clear filters** button. I used it in `components/SubjectsExplorer.jsx` to search subject names, descriptions and topic titles, and in `components/PracticeClient.jsx` to search all 36 questions.
 
-First I built `components/SearchFilter.jsx` as a reusable component with a search box, a subject dropdown, an optional difficulty dropdown, a result counter and a Clear filters button. I used it inside `components/SubjectsExplorer.jsx` so students can search subject names, descriptions and topic titles while filtering by subject at the same time. When nothing matches, it shows a simple message instead of leaving a blank screen.
+Then I built the Practice page so students can choose an option and click **Check answer** to see the correct answer and explanation. I built the interactive quiz in `components/QuizClient.jsx` with three screens: setup (subject, difficulty, length), quiz in progress (answers can be changed), and result (options are locked and the score is calculated with `Math.round((correct / total) * 100)`).
 
-Then I built the Practice page in `components/PracticeClient.jsx` and `app/practice/page.js`. All 36 questions are grouped by subject, and the search box, subject filter and difficulty filter all work together. Students can choose an option and click Check answer to see whether they got it right along with the explanation. Because `PracticeClient.jsx` uses `useSearchParams()`, I wrapped it in `<Suspense>` inside `app/practice/page.js`.
+To save progress I created `lib/progress.js`, which stores quiz results in `smartSchoolResults` and studied subjects plus `lastTopic` in `smartSchoolProgress`. I added `ContinueLearningButton` under each topic and updated `app/dashboard/page.js` to show quiz counts, latest score, average progress, studied subjects, saved results and a **Continue here →** link.
 
-After that I worked on the interactive quiz in `components/QuizClient.jsx` and `app/quiz/page.js`. It has three screens: setup (choose subject, difficulty and length), quiz in progress (pick answers and change them if you want), and the result screen. Once the student submits, the option buttons are disabled so answers cannot be changed, and the score is calculated using `Math.round((correct / total) * 100)`. It shows the total questions, correct answers, wrong answers, percentage, a short performance message and explanations.
+For responsiveness, I changed the Navbar collapse breakpoint to `lg` and added `min-h-10` to small buttons. I checked 8 pages at 1280 px, 768 px and 375 px with no horizontal scrolling. I ran `npm run lint` and `npm run build` (both 0 errors) and checked all routes on my local server.
 
-To save progress, I created `lib/progress.js` which writes finished quizzes to `smartSchoolResults` and keeps track of studied subjects and the last topic in `smartSchoolProgress`. I added `components/ContinueLearningButton.jsx` under each topic on `/subjects/[id]` so students can click "Mark topic as studied" and come back to it from the dashboard. I updated `app/dashboard/page.js` to read everything in `useEffect` and show the welcome message, email, number of completed quizzes, latest score, average progress bar, Continue Learning section, studied subjects and saved quiz results.
+I also fixed my documentation so it matches the real code: I rewrote `docs/TECHNICAL-REPORT.md` with all Appendix B sections (including Research and Concepts and an AI Use Log), corrected old topic names and function names in `screenshots/README.md`, added the honest GitHub push table and the technical report link to `README.md`, and updated `docs/NEXTJS-CONCEPTS.md` and both weekly progress reports.
 
-For responsiveness, I checked the layout on desktop, tablet and phone widths using Tailwind CSS classes. I changed the navbar collapse breakpoint to `lg` so tablet screens use the mobile menu instead of crowding all six links, and I added `min-h-10` to smaller buttons so they are easier to tap on a phone.
+## 2. What I learned
 
-I ran `npm run lint` and `npm run build` and both passed with no errors. My test checklist is in `docs/TESTING.md`, my screenshots are in `screenshots/`, and I rewrote `README.md` with setup instructions, features, screenshots and project status. I also removed `docs/TECHNICAL-REPORT.pdf` because I do not want the old PDF in the project while I am still updating the markdown report.
+I became more comfortable combining filter conditions with `&&`, locking buttons after a quiz is submitted, calculating percentages, saving and reading arrays/objects in `localStorage`, and fixing Next.js `Suspense` errors. I also learned that documentation must be checked against the real code, and that I should never invent push dates or results.
 
-## Problems I ran into
+## 3. What challenged me
 
-Next.js 16 gave me a couple of build and warning issues with `Suspense`. Both `useSearchParams()` (on Practice and Quiz) and `await params` (on `/subjects/[id]` with `cacheComponents` enabled) needed to be wrapped inside `<Suspense>` boundaries with simple loading fallbacks. Once I did that, the warnings cleared and the build passed cleanly.
+Next.js 16 needed `<Suspense>` boundaries in two places: for `useSearchParams()` on `/practice` and `/quiz`, and for `await params` on `/subjects/[id]` when `cacheComponents` is enabled. During browser testing, `/subjects/[id]` showed a console error before I wrapped the async part in `<Suspense>`. I also noticed my old `screenshots/README.md` still described old topic names and an old function name, and my technical report was missing the required research answers and AI Use Log.
 
-When reviewing my own files at the end, I also noticed a few things that got out of sync:
+## 4. How I solved the challenges
 
-- `screenshots/README.md` still mentions old topic names for English and Science, and calls a function `loginUser()` instead of `findUserForLogin()` and `logInUser()`.
-- Some older screenshots still show the old navbar icons from before I switched `Navbar.jsx` to plain text labels (`SS` and `Menu`/`Close`).
-- `docs/TECHNICAL-REPORT.md` still needs to follow every heading from Appendix B, especially Research and Concepts and an AI Use Log.
+I wrapped `PracticeClient` and `QuizClient` in `<Suspense>` in their `page.js` files, and split `app/subjects/[id]/page.js` into a default wrapper with `<Suspense fallback={...}>` around an async `SubjectDetails` component. After that the console errors were gone and all 21 checks in `docs/TESTING.md` passed. I compared every documentation file with the code and corrected the topic names, function names, repository link and missing report sections.
 
-I also noticed that because everything is stored in browser `localStorage`, quiz results and progress are shared in the browser rather than separated for each user account. That is fine for a school demo, as long as I explain it clearly as a limitation.
+## 5. What I will work on next
 
-## What I learned
+I will complete the remaining scheduled GitHub pushes (Wednesday 30 December, Friday 1 January and Sunday 3 January), confirm that my teacher `tedeveloper1` has been invited as a collaborator on GitHub, fill in my index number in the title page and reports, and practise a 10-minute live demonstration of each project before presenting.
 
-This week made me much more comfortable combining filter conditions in JavaScript, disabling buttons after a quiz is submitted, calculating percentages properly, saving and reading arrays/objects in `localStorage`, and fixing Next.js `Suspense` errors. I also learned that I should double-check my README and notes against the real code instead of assuming they still match.
+## 6. Link to my GitHub repository
 
-## What is left to do
+https://github.com/angelokarera/l5-sod-school-platform-1.git
 
-The app itself runs and builds cleanly (`npm run lint` and `npm run build` both pass with 0 errors), and I still have a few finishing tasks before final submission:
+## 7. Screenshots or other evidence
 
-- Update `screenshots/README.md` so the topic names and function names match the real code (and retake screenshots if I want them to show the updated navbar text).
-- Update `docs/TECHNICAL-REPORT.md` to match all Appendix B sections, including Research and Concepts and an AI Use Log.
-- Confirm whether I should keep the `nkusikarera` remote URL or switch to `angelokarera`.
-- Commit and push the finished files to GitHub following the Wednesday, Friday and Sunday schedule (only the first two README commits are pushed so far).
-- Check on GitHub that `tedeveloper1` has been invited as a collaborator.
+- `screenshots/app/04-dashboard.png` — dashboard with 75% latest score, progress bar, studied subjects and saved result.
+- `screenshots/app/06-subjects-search.png` — searching "Algebra" finds Mathematics.
+- `screenshots/app/10-practice.png` — filtered practice question with checked answer and explanation.
+- `screenshots/app/11-quiz-in-progress.png` — quiz in progress with selectable options.
+- `screenshots/app/12-quiz-result.png` — automatic marking: 75% from `(3 ÷ 4) × 100`.
+- `screenshots/extra/01-dashboard-new.png` — empty dashboard for a new student.
+- `screenshots/extra/02-quiz-setup.png` — quiz setup screen.
+- `screenshots/extra/03-mobile-home.png` — homepage at phone width 375 px, no horizontal scrolling.
+- `screenshots/extra/04-mobile-menu.png` — open mobile menu showing all 6 links.
+- `screenshots/code/01-app-page-js.png` to `screenshots/code/10-app-subjects-id-page-js.png` — real code screenshots of 10 important files.
+
+Every screenshot has an explanation in `screenshots/README.md`.
+
+## Evidence of the weekly pushes
+
+| Push | Date | What was pushed | Commit message(s) |
+|---|---|---|---|
+| Wednesday | Wednesday 30 December 2026 | Not yet at the time I am writing this (29 December) — I will push the corrected documentation then | — |
+| Friday | Friday 1 January 2027 | Not yet | — |
+| Sunday | Sunday 3 January 2027 | Not yet — I will push this report with the final Sunday push | — |
+
+I am writing this report on 29 December 2026, so I cannot honestly claim the three Week 2 pushes have happened yet. My verified commits so far are 23 December (`e1fb4aa`, `4b85acb`) and 27 December (`46e399c`, `9b4a100`, `90874f1`), plus the documentation fix commit I will make today. I still need to confirm the teacher collaborator (`tedeveloper1`) on GitHub.

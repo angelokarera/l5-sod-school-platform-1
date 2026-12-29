@@ -52,6 +52,11 @@ l5-sod-school-platform/
     SubjectCard.jsx         Reusable subject card
     QuizQuestion.jsx        Reusable question card
     ProgressBar.jsx         Reusable progress indicator
+    SearchFilter.jsx        Reusable search + filter bar
+    SubjectsExplorer.jsx    Search state for the Subjects page
+    PracticeClient.jsx      Practice question list and checking
+    QuizClient.jsx          Quiz setup, answering and marking
+    ContinueLearningButton.jsx  Saves the last studied topic
   data/
     navigation.js           Navbar links
     subjects.js             Subjects and learning notes
@@ -59,9 +64,15 @@ l5-sod-school-platform/
   lib/
     storage.js              Safe localStorage helpers
     auth.js                 Demo login/registration helpers
+    progress.js             Saved quiz results and studied topics
   docs/
     NEXTJS-CONCEPTS.md      This explanation
+    TECHNICAL-REPORT.md     My full technical report
+    TESTING.md              My 21 testing activities
+  screenshots/              Real app, code and mobile screenshots
   public/                   Static images
+  PROGRESS_WEEK1.md         Week 1 progress report
+  PROGRESS_WEEK2.md         Week 2 progress report
   README.md                 Project documentation
 ```
 
@@ -107,16 +118,24 @@ I use `<Link href="/subjects">Subjects</Link>` from `next/link` instead of norma
 
 In Next.js 15 and 16, `params` is a Promise, so I read it with `await`:
 
-```js
-export default async function SubjectDetailPage({ params }) {
-  const { id } = await params;
+```jsx
+export default function SubjectDetailPage({ params }) {
+  return (
+    <Suspense fallback={<p>Loading subject notes...</p>}>
+      <SubjectDetails paramsPromise={params} />
+    </Suspense>
+  );
+}
+
+async function SubjectDetails({ paramsPromise }) {
+  const { id } = await paramsPromise;
   const subject = getSubjectById(id);
   if (!subject) notFound();
   // ...show the subject and its topics
 }
 ```
 
-I also wrote `generateStaticParams()` to list the three valid ids ahead of time, and `notFound()` for unknown ids. Because `cacheComponents` is enabled, Next.js 16 also wants URL data (`params`) read inside a `<Suspense>` boundary, so the default page wraps an async `SubjectDetails` component in `<Suspense>` with a small "Loading subject notes..." fallback. During testing this fixed 4 console errors.
+I also wrote `generateStaticParams()` to list the three valid ids ahead of time, and `notFound()` for unknown ids. Because `cacheComponents` is enabled, Next.js 16 also wants URL data (`params`) read inside a `<Suspense>` boundary. During testing this fixed the console errors on that page.
 
 ## 9. Server Components and Client Components
 
@@ -131,6 +150,7 @@ Putting `"use client";` as the very first line of a file tells Next.js that this
 
 - `components/Navbar.jsx` (mobile menu state and logout)
 - `app/login/page.js`, `app/register/page.js`, `app/dashboard/page.js` (state, events, localStorage)
+- `components/SearchFilter.jsx`, `components/SubjectsExplorer.jsx`, `components/PracticeClient.jsx`, `components/QuizClient.jsx`, `components/ContinueLearningButton.jsx` (search, practice, quiz and progress buttons)
 - `app/error.js` (React error boundaries must be Client Components because they use `reset()` on a button)
 
 ## 11. Loading interfaces using loading.js
