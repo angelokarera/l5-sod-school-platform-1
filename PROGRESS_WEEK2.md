@@ -5,7 +5,7 @@
 | Week | Week 2 (Days 8 to 14) |
 | Student name and class | Nkusi karera Ange · L5SOD A |
 | GitHub username | `angelokarera` |
-| Repository link | https://github.com/nkusikarera/l5-sod-school-platform.git |
+| Repository link | https://github.com/angelokarera/l5-sod-school-platform-1.git |
 | Dates covered (Monday to Sunday) | Monday 28 December 2026 to Sunday 3 January 2027 |
 
 ## 1. What I completed this week
@@ -38,7 +38,7 @@ I will complete the remaining scheduled GitHub pushes (Wednesday 30 December, Fr
 
 ## 6. Link to my GitHub repository
 
-https://github.com/nkusikarera/l5-sod-school-platform.git
+https://github.com/angelokarera/l5-sod-school-platform-1.git
 
 ## 7. Screenshots or other evidence
 

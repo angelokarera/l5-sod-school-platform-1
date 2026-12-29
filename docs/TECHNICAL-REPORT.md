@@ -9,7 +9,7 @@
 **Module:** React Development with Next.js
 **School:** World Mission High School
 **Date:** 29 December 2026
-**GitHub repository:** https://github.com/nkusikarera/l5-sod-school-platform.git
+**GitHub repository:** https://github.com/angelokarera/l5-sod-school-platform-1.git
 
 ---
 
